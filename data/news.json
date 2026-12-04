@@ -1,15 +1,24 @@
 {
   "snapshotDate": "2026-12-03",
-  "updateCountToday": 1,
+  "updateCountToday": 4,
   "items": [
     {
-      "title": "女子躲衣柜听到婆婆挑拨离间女儿",
+      "title": "妻子转卖亡夫4盒止痛药获刑6个月",
       "source": "微博热搜",
-      "heat": 16.2,
+      "heat": 31.8,
       "excerpt": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E8%BA%B2%E8%A1%A3%E6%9F%9C%E5%90%AC%E5%88%B0%E5%A9%86%E5%A9%86%E6%8C%91%E6%8B%A8%E7%A6%BB%E9%97%B4%E5%A5%B3%E5%84%BF",
-      "category": "婚姻",
+      "url": "https://s.weibo.com/weibo?q=%E5%A6%BB%E5%AD%90%E8%BD%AC%E5%8D%96%E4%BA%A1%E5%A4%AB4%E7%9B%92%E6%AD%A2%E7%97%9B%E8%8D%AF%E8%8E%B7%E5%88%916%E4%B8%AA%E6%9C%88",
+      "category": "夫妻感情",
       "rank": 1
+    },
+    {
+      "title": "美发夫妻月入一万供儿读二本",
+      "source": "微博热搜",
+      "heat": 13.4,
+      "excerpt": "",
+      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%8F%91%E5%A4%AB%E5%A6%BB%E6%9C%88%E5%85%A5%E4%B8%80%E4%B8%87%E4%BE%9B%E5%84%BF%E8%AF%BB%E4%BA%8C%E6%9C%AC",
+      "category": "夫妻感情",
+      "rank": 2
     }
   ]
 }
