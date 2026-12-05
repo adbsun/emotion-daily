@@ -1,15 +1,33 @@
 {
   "snapshotDate": "2026-12-04",
-  "updateCountToday": 2,
+  "updateCountToday": 5,
   "items": [
     {
-      "title": "马思纯结婚张晚意只出200份子钱",
+      "title": "曝江疏影结婚了",
       "source": "微博热搜",
-      "heat": 46.4,
+      "heat": 36.5,
       "excerpt": "",
-      "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%80%9D%E7%BA%AF%E7%BB%93%E5%A9%9A%E5%BC%A0%E6%99%9A%E6%84%8F%E5%8F%AA%E5%87%BA200%E4%BB%BD%E5%AD%90%E9%92%B1",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86",
       "category": "婚姻",
       "rank": 1
+    },
+    {
+      "title": "亲戚连送四五箱甜饮料给孩子",
+      "source": "微博热搜",
+      "heat": 30.4,
+      "excerpt": "",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%B2%E6%88%9A%E8%BF%9E%E9%80%81%E5%9B%9B%E4%BA%94%E7%AE%B1%E7%94%9C%E9%A5%AE%E6%96%99%E7%BB%99%E5%AD%A9%E5%AD%90",
+      "category": "育儿",
+      "rank": 2
+    },
+    {
+      "title": "加班一周陪老婆旅游他提离婚",
+      "source": "微博热搜",
+      "heat": 25.0,
+      "excerpt": "",
+      "url": "https://s.weibo.com/weibo?q=%E5%8A%A0%E7%8F%AD%E4%B8%80%E5%91%A8%E9%99%AA%E8%80%81%E5%A9%86%E6%97%85%E6%B8%B8%E4%BB%96%E6%8F%90%E7%A6%BB%E5%A9%9A",
+      "category": "婚姻",
+      "rank": 3
     }
   ]
 }
