@@ -1,15 +1,24 @@
 {
   "snapshotDate": "2026-12-18",
-  "updateCountToday": 2,
+  "updateCountToday": 4,
   "items": [
+    {
+      "title": "孩子偷拿12700元买手机家长退费遭拒",
+      "source": "微博热搜",
+      "heat": 55.1,
+      "excerpt": "",
+      "url": "https://s.weibo.com/weibo?q=%E5%AD%A9%E5%AD%90%E5%81%B7%E6%8B%BF12700%E5%85%83%E4%B9%B0%E6%89%8B%E6%9C%BA%E5%AE%B6%E9%95%BF%E9%80%80%E8%B4%B9%E9%81%AD%E6%8B%92",
+      "category": "育儿",
+      "rank": 1
+    },
     {
       "title": "刘德华公开结婚日期",
       "source": "微博热搜",
-      "heat": 337.8,
+      "heat": 39.4,
       "excerpt": "",
       "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%BE%B7%E5%8D%8E%E5%85%AC%E5%BC%80%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F",
       "category": "婚姻",
-      "rank": 1
+      "rank": 2
     }
   ]
 }
