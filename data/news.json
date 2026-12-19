@@ -1,15 +1,24 @@
 {
   "snapshotDate": "2026-12-18",
-  "updateCountToday": 5,
+  "updateCountToday": 6,
   "items": [
     {
       "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
       "source": "微博热搜",
-      "heat": 7.1,
+      "heat": 7.0,
       "excerpt": "",
       "url": "https://s.weibo.com/weibo?q=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95",
       "category": "婚姻",
       "rank": 1
+    },
+    {
+      "title": "给婆婆录293只动物饲养教程",
+      "source": "微博热搜",
+      "heat": 3.6,
+      "excerpt": "",
+      "url": "https://s.weibo.com/weibo?q=%E7%BB%99%E5%A9%86%E5%A9%86%E5%BD%95293%E5%8F%AA%E5%8A%A8%E7%89%A9%E9%A5%B2%E5%85%BB%E6%95%99%E7%A8%8B",
+      "category": "婚姻",
+      "rank": 2
     }
   ]
 }
