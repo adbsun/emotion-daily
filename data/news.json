@@ -1,15 +1,24 @@
 {
   "snapshotDate": "2026-12-24",
-  "updateCountToday": 4,
+  "updateCountToday": 6,
   "items": [
     {
       "title": "医生一百多斤踩孩子做康复",
       "source": "微博热搜",
-      "heat": 14.6,
+      "heat": 4.5,
       "excerpt": "",
       "url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E7%94%9F%E4%B8%80%E7%99%BE%E5%A4%9A%E6%96%A4%E8%B8%A9%E5%AD%A9%E5%AD%90%E5%81%9A%E5%BA%B7%E5%A4%8D",
       "category": "育儿",
       "rank": 1
+    },
+    {
+      "title": "妈妈被孩子当众说丑崩溃流泪",
+      "source": "微博热搜",
+      "heat": 2.8,
+      "excerpt": "",
+      "url": "https://s.weibo.com/weibo?q=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA",
+      "category": "育儿",
+      "rank": 2
     }
   ]
 }
