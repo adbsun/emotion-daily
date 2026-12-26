@@ -1,15 +1,24 @@
 {
   "snapshotDate": "2026-12-25",
-  "updateCountToday": 4,
+  "updateCountToday": 6,
   "items": [
     {
       "title": "韩国前总统千金离婚分走47亿",
       "source": "微博热搜",
-      "heat": 22.2,
+      "heat": 3.9,
       "excerpt": "",
       "url": "https://s.weibo.com/weibo?q=%E9%9F%A9%E5%9B%BD%E5%89%8D%E6%80%BB%E7%BB%9F%E5%8D%83%E9%87%91%E7%A6%BB%E5%A9%9A%E5%88%86%E8%B5%B047%E4%BA%BF",
       "category": "婚姻",
       "rank": 1
+    },
+    {
+      "title": "三甲医生回应百斤成人踩孩子做康复",
+      "source": "微博热搜",
+      "heat": 3.9,
+      "excerpt": "",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%89%E7%94%B2%E5%8C%BB%E7%94%9F%E5%9B%9E%E5%BA%94%E7%99%BE%E6%96%A4%E6%88%90%E4%BA%BA%E8%B8%A9%E5%AD%A9%E5%AD%90%E5%81%9A%E5%BA%B7%E5%A4%8D",
+      "category": "育儿",
+      "rank": 2
     }
   ]
 }
